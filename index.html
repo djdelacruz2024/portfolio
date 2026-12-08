@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David De La Cruz · AI/ML Engineer</title>
+  <meta name="description" content="David De La Cruz: M.S. Computer Science student at UTEP building and evaluating LLM systems: benchmarks, LLM-as-judge pipelines, and AI agents.">
+  <meta property="og:title" content="David De La Cruz · AI/ML Engineer">
+  <meta property="og:description" content="I build and evaluate LLM systems: benchmarks, LLM-as-judge pipelines, and AI agents.">
+  <meta property="og:image" content="images/headshot.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">David De La Cruz</a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#approach">Approach</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap">
+      <img class="headshot" src="images/headshot.jpg" width="720" height="720"
+           alt="Headshot of David De La Cruz">
+      <div>
+        <p class="eyebrow">AI/ML Engineer · M.S. Computer Science, UTEP</p>
+        <h1>I build LLM systems and measure whether they actually work.</h1>
+        <p class="lede">
+          I design evaluation pipelines, LLM-as-judge scoring, and AI agents.
+          At Elevance Health I benchmarked LLMs for healthcare use cases. Now I'm building
+          agents and retrieval systems, and I hold each one to a test set.
+        </p>
+        <div class="links">
+          <a class="btn primary" href="https://github.com/djdelacruz2024" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/david-de-la-cruz-aa5762164/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            LinkedIn
+          </a>
+          <!-- Resume: drop resume.pdf in this folder and uncomment the line below.
+          <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (cards come from projects.js) ============ -->
+    <section id="projects" class="wrap section">
+      <h2>Featured projects</h2>
+      <div id="featured" class="grid"></div>
+
+      <h3 class="sub">More on GitHub</h3>
+      <ul id="more" class="more"></ul>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="wrap section">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article class="role">
+          <div class="role-head">
+            <h3>AI/ML Software Engineering Intern · Elevance Health</h3>
+            <span class="when">Summer 2026</span>
+          </div>
+          <ul>
+            <li>Built an internal framework that benchmarked five LLMs (GPT and Claude models) against a healthcare golden dataset, measuring latency, cost, accuracy, and faithfulness.</li>
+            <li>Designed LLM-as-judge scoring with a custom empathy metric for member-facing answers.</li>
+            <li>Created a no-RAG benchmark to test how models behave when retrieval comes back empty.</li>
+            <li>Wrote scrapers that collect public Medicaid documents for evaluation data.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <div class="role-head">
+            <h3>M.S. Computer Science · University of Texas at El Paso</h3>
+            <span class="when">Expected May 2027</span>
+          </div>
+          <p>Focus on machine learning and generative AI. Earlier: B.A. in English with a minor in Legal Reasoning, which is why I write clear documentation and read policy documents closely.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section id="approach" class="wrap section">
+      <h2>How I build</h2>
+      <div class="grid three">
+        <div class="card plain">
+          <h3>Evaluation first</h3>
+          <p>I write the test set before the first model call. Every milestone ends with a number, so I can show that a change made things better.</p>
+        </div>
+        <div class="card plain">
+          <h3>I own the architecture</h3>
+          <p>I use AI coding tools like Claude Code every day. I decide the design and the tradeoffs, and I can explain and defend every part of it.</p>
+        </div>
+        <div class="card plain">
+          <h3>Ship it</h3>
+          <p>Each project gets a README, tests, and a live demo where possible. A project people can try teaches me more than one that only runs on my laptop.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Open to LLM / GenAI engineering roles, and to relocating.</p>
+    <p>
+      <a href="https://github.com/djdelacruz2024" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/david-de-la-cruz-aa5762164/" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+    <p class="fine">© <span id="year"></span> David De La Cruz</p>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
