@@ -1,6 +1,6 @@
 # Portfolio
 
-My personal site: featured projects, experience, and links. It's plain HTML, CSS, and JavaScript with no build step, deployed on Vercel.
+Live at **[djdelacruz.dev](https://djdelacruz.dev)**. My personal site: featured projects, experience, and links. It's plain HTML, CSS, and JavaScript with no build step, deployed on Vercel.
 
 ## Add a project
 
