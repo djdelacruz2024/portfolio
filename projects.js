@@ -34,13 +34,12 @@ const PROJECTS = [
   {
     title: "Turtle World",
     featured: true,
-    status: "In progress",
     summary:
-      "An autonomous AI turtle in a persistent 3D world. He perceives, remembers, has moods and goals, and chooses what to do with an LLM brain on a strict token budget. The world keeps running when no browser is open.",
+      "An autonomous AI turtle in a persistent 3D world. Code computes his feelings, needs, and moods; he befriends a frog, songbirds, and a shy rabbit, paints, and asks for things he can't make himself. A Claude Haiku brain chooses what he does on a hard monthly budget, and he lives free on rule-based instincts when it's off.",
     decision:
-      "Design choice: the server is authoritative. A Python simulation owns the world and saves to SQLite, and the 3D client only displays it over WebSockets.",
-    tags: ["Python", "FastAPI", "SQLite", "WebSockets", "React Three Fiber", "LLM agent"],
-    github: "",
+      "Design choice: code feels, the AI only chooses. Evaluated on 40 real decision moments, the AI's choices fit his needs 82% of the time vs. 63% for his instincts, at $0.00015 per decision. Chasing a regression exposed a bias in my own LLM judge, documented in the repo.",
+    tags: ["Python", "FastAPI", "React Three Fiber", "Claude", "LLM-as-judge", "Evals"],
+    github: "https://github.com/djdelacruz2024/turtle-world",
     demo: "",
   },
   {
